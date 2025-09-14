@@ -1,0 +1,107 @@
+body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  width: 100vw;
+  font-family: 'Segoe UI', sans-serif;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  overflow: hidden;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  transition: background-image 1s ease-in-out;
+}
+
+/* ===== TOP BAR ===== */
+#top-bar {
+  width: 100;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+  background: rgba(0,0,0,0.5); /* semi-transparent */
+  box-shadow: 0 0 20px rgba(0,0,0,0.7);
+  border-bottom: 2px solid rgba(255,255,255,0.5);
+  box-sizing: border-box;
+}
+
+#clock {
+  font-size: 4rem;
+  font-weight: bold;
+  padding: 10px 20px;
+  border: 2px solid rgba(255,255,255,0.6);
+  border-radius: 15px;
+  text-shadow: 0 0 15px rgba(0,0,0,0.8);
+}
+
+#calendar {
+  font-size: 4rem;
+  padding: 8px 15px;
+  border: 2px solid rgba(255,255,255,0.6);
+  border-radius: 12px;
+  text-shadow: 0 0 10px rgba(0,0,0,0.8);
+}
+
+/* ===== WEATHER BOX ===== */
+#weather {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: rgba(0, 0, 0, 0.4);
+  padding: 100px 100px;
+  border-radius: 20px;
+  box-shadow: 0 0 25px rgba(0,0,0,0.7);
+  border: 2px solid rgba(255,255,255,0.3);
+}
+
+#weather-icon {
+  width: 300px;
+  height: 300px;
+  margin-bottom: 0px;
+}
+
+#temp {
+  font-size: 5rem;
+  font-weight: bold;
+}
+
+#city {
+  font-size: 1.5rem;
+}
+
+#humidity, #wind, #feels-like {
+  font-size: 1.2rem;
+  margin-top: 5px;
+}
+
+/* ===== SYSTEM STATS ===== */
+#sys-stats {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  font-size: 1.2rem;
+  background: rgba(0,0,0,0.3);
+  padding: 10px 15px;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.5);
+}
+
+/* ===== MUSIC PLAYER ===== */
+#music-player {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 1.2rem;
+  background: rgba(0,0,0,0.5);
+  padding: 10px 20px;
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.6);
+  display: flex;
+  align-items: center;
+  z-index: 1000;
+}
